@@ -132,30 +132,52 @@
     </div>
   </div>
 
-  <!-- Enquiry Banner -->
-  <section class="section-padding" style="padding-top: 160px; padding-bottom: 50px;" aria-label="Enquiry Banner">
+  <!-- Enquiry Unique Bespoke Hero -->
+  <section class="hero-enquiry-unique" aria-label="Enquiry Banner">
     <div class="container text-center">
-      <span class="about-subtitle">BOOKING QUESTIONNAIRE</span>
-      <h1 class="display-5 font-serif mt-2 mb-3">Shoot Enquiry</h1>
-      <p class="text-secondary max-width-600 mx-auto font-sans">Provide details about your project scale, design elements, styling requirements, and preferred scheduling windows.</p>
+      <div class="hero-masthead-pill">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        <span>⚡ 24-HOUR BOOKING DESK RESPONSE SLA</span>
+      </div>
+      <h1 class="display-4 font-serif mt-1 mb-3">Shoot Questionnaire & Consultation</h1>
+      <p class="text-secondary max-width-600 mx-auto font-sans" style="font-size: 0.95rem; line-height: 1.7;">
+        Submit your project scale, design elements, styling requirements, and preferred scheduling windows. Our studio director will review your architectural brief and coordinate a production timeline.
+      </p>
+
+      <div class="hero-enquiry-workflow-strip">
+        <div class="workflow-step-pill">
+          <span class="step-num">01</span>
+          <span>Spatial Scope & Location</span>
+        </div>
+        <span class="workflow-step-divider">→</span>
+        <div class="workflow-step-pill">
+          <span class="step-num">02</span>
+          <span>Natural Light Feasibility</span>
+        </div>
+        <span class="workflow-step-divider">→</span>
+        <div class="workflow-step-pill">
+          <span class="step-num">03</span>
+          <span>Production & Delivery</span>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Form Section -->
-  <section class="section-padding pt-0" aria-label="Shoot Booking Form Container">
+  <section class="section-padding" aria-label="Shoot Booking Form Container">
     <div class="container">
       <div class="enquiry-form-section">
         
         <!-- Error Feedback State -->
         <div class="form-feedback-card error-state mb-5" id="enquiryErrorCard">
-          <div class="feedback-icon error">âš </div>
+          <div class="feedback-icon error">⚠️</div>
           <h2 class="font-serif text-dark h4 mb-2">Validation Error</h2>
           <p class="small text-secondary mb-0">Some required fields are missing or contain invalid formats. Please review the highlighted boxes below.</p>
         </div>
 
         <!-- Success Feedback State -->
         <div class="form-feedback-card success-state" id="enquirySuccessCard">
-          <div class="feedback-icon success">âœ“</div>
+          <div class="feedback-icon success">✓</div>
           <h2 class="font-serif text-dark h3 mb-3">Enquiry Submitted</h2>
           <p class="text-secondary font-sans mb-4" style="max-width: 500px; margin: 0 auto;">Thank you. Your shoot specifications have been logged at our booking desk. We will coordinate a call within 24 hours to align on pricing details and scheduling options.</p>
           <button class="btn-editorial btn-enquiry-reset">Submit Another Enquiry</button>
@@ -164,122 +186,159 @@
         <!-- Enquiry Form -->
         <form id="shootEnquiryForm" novalidate aria-label="Shoot Questionnaire Form">
           
-          <!-- Fieldset 1: Client Info -->
-          <div class="mb-5">
-            <h2 class="form-fieldset-title">Client Information</h2>
+          <!-- Fieldset 1: Client Info (Redesigned) -->
+          <div class="form-fieldset-container">
+            <h2 class="form-fieldset-title">01 // Client Information</h2>
             <div class="row">
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="text" id="clientName" class="form-input-editorial" placeholder=" " required>
-                  <label for="clientName" class="form-label-editorial">FULL NAME *</label>
-                  <span class="validation-error-msg" id="err-clientName">Please enter your name.</span>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="clientName" class="form-field-label">
+                    <span>Full Name <span class="required-star">*</span></span>
+                    <span class="label-subtext">Architect / Lead</span>
+                  </label>
+                  <input type="text" id="clientName" class="form-control-luxury" placeholder="e.g. Alexander Wright" required>
+                  <span class="validation-error-msg" id="err-clientName">Please enter your full name.</span>
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="text" id="clientCompany" class="form-input-editorial" placeholder=" ">
-                  <label for="clientCompany" class="form-label-editorial">COMPANY / STUDIO</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="clientCompany" class="form-field-label">
+                    <span>Company / Studio</span>
+                    <span class="label-subtext">Firm name</span>
+                  </label>
+                  <input type="text" id="clientCompany" class="form-control-luxury" placeholder="e.g. Studio Forma Design">
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="email" id="clientEmail" class="form-input-editorial" placeholder=" " required>
-                  <label for="clientEmail" class="form-label-editorial">EMAIL ADDRESS *</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="clientEmail" class="form-field-label">
+                    <span>Email Address <span class="required-star">*</span></span>
+                    <span class="label-subtext">Direct inbox</span>
+                  </label>
+                  <input type="email" id="clientEmail" class="form-control-luxury" placeholder="e.g. alexander@studioforma.com" required>
                   <span class="validation-error-msg" id="err-clientEmail">Please enter a valid email address.</span>
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="tel" id="clientPhone" class="form-input-editorial" placeholder=" " required>
-                  <label for="clientPhone" class="form-label-editorial">PHONE NUMBER *</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="clientPhone" class="form-field-label">
+                    <span>Phone Number <span class="required-star">*</span></span>
+                    <span class="label-subtext">WhatsApp / Mobile</span>
+                  </label>
+                  <input type="tel" id="clientPhone" class="form-control-luxury" placeholder="e.g. +91 98765 43210" required>
                   <span class="validation-error-msg" id="err-clientPhone">Please enter your phone number.</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Fieldset 2: Project Info -->
-          <div class="mb-5">
-            <h2 class="form-fieldset-title">Project Information</h2>
+          <!-- Fieldset 2: Project Info (Redesigned) -->
+          <div class="form-fieldset-container">
+            <h2 class="form-fieldset-title">02 // Project Information</h2>
             <div class="row">
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <div class="form-select-wrapper">
-                    <select id="projectCategory" class="form-select-editorial" required>
-                      <option value="" disabled selected></option>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="projectCategory" class="form-field-label">
+                    <span>Project Typology <span class="required-star">*</span></span>
+                    <span class="label-subtext">Select space category</span>
+                  </label>
+                  <div class="select-wrapper-luxury">
+                    <select id="projectCategory" class="form-control-luxury" required>
+                      <option value="" disabled selected>Select Typology Category...</option>
                       <option value="residential">Residential Interior</option>
-                      <option value="architecture">Architecture Facade</option>
+                      <option value="architecture">Architecture Facade & Structure</option>
                       <option value="hospitality">Hospitality & Resort</option>
                       <option value="real-estate">Real Estate Staging</option>
-                      <option value="commercial">Commercial Space</option>
+                      <option value="commercial">Commercial & Workspace</option>
                     </select>
                   </div>
-                  <label for="projectCategory" class="form-label-editorial" style="top:-12px; font-size:0.75rem; color:var(--accent-color);">PROJECT TYPE *</label>
-                  <span class="validation-error-msg" id="err-projectCategory">Please choose a project type.</span>
+                  <span class="validation-error-msg" id="err-projectCategory">Please choose a project typology.</span>
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="text" id="projectName" class="form-input-editorial" placeholder=" " required>
-                  <label for="projectName" class="form-label-editorial">PROJECT NAME (E.G. THE SKYLOFT RESIDENCE) *</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="projectName" class="form-field-label">
+                    <span>Project Name <span class="required-star">*</span></span>
+                    <span class="label-subtext">Site or villa title</span>
+                  </label>
+                  <input type="text" id="projectName" class="form-control-luxury" placeholder="e.g. The Glasshouse Pavilion" required>
                   <span class="validation-error-msg" id="err-projectName">Please enter the project name.</span>
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="text" id="projectLocation" class="form-input-editorial" placeholder=" " required>
-                  <label for="projectLocation" class="form-label-editorial">PROJECT LOCATION (CITY / REGION) *</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="projectLocation" class="form-field-label">
+                    <span>Project Location <span class="required-star">*</span></span>
+                    <span class="label-subtext">City & Region</span>
+                  </label>
+                  <input type="text" id="projectLocation" class="form-control-luxury" placeholder="e.g. Bengaluru, Karnataka / Alibaug, MH" required>
                   <span class="validation-error-msg" id="err-projectLocation">Please specify the location.</span>
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="form-group-editorial">
-                  <input type="text" id="propertyType" class="form-input-editorial" placeholder=" ">
-                  <label for="propertyType" class="form-label-editorial">PROPERTY SIZE (E.G. 3BHK, 4500 SQFT)</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="propertyType" class="form-field-label">
+                    <span>Property Scale / Size</span>
+                    <span class="label-subtext">Sq.ft / Typology</span>
+                  </label>
+                  <input type="text" id="propertyType" class="form-control-luxury" placeholder="e.g. 4,800 sq.ft Villa / 3BHK Penthouse">
                 </div>
               </div>
             </div>
           </div>
 
           <!-- Fieldset 3: Shoot Details -->
-          <div class="mb-5">
-            <h2 class="form-fieldset-title">Shoot Details</h2>
-            <div class="date-picker-row">
-              <div class="form-group-editorial">
-                <input type="date" id="preferredDate" class="form-input-editorial" required>
-                <label for="preferredDate" class="form-label-editorial" style="top:-12px; font-size:0.75rem; color:var(--accent-color);">PREFERRED SHOOT DATE *</label>
-                <span class="validation-error-msg" id="err-preferredDate">Please select a preferred shoot date.</span>
+          <div class="form-fieldset-container">
+            <h2 class="form-fieldset-title">03 // Shoot Timeline & Scope</h2>
+            <div class="row">
+              <div class="col-md-6">
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="preferredDate" class="form-field-label">
+                    <span>Preferred Shoot Date <span class="required-star">*</span></span>
+                    <span class="label-subtext">Primary window</span>
+                  </label>
+                  <input type="date" id="preferredDate" class="form-control-luxury" required>
+                  <span class="validation-error-msg" id="err-preferredDate">Please select a preferred shoot date.</span>
+                </div>
               </div>
-              <div class="form-group-editorial">
-                <input type="date" id="alternativeDate" class="form-input-editorial">
-                <label for="alternativeDate" class="form-label-editorial" style="top:-12px; font-size:0.75rem; color:var(--accent-color);">ALTERNATIVE DATE</label>
+              <div class="col-md-6">
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="alternativeDate" class="form-field-label">
+                    <span>Alternative Date</span>
+                    <span class="label-subtext">Backup window</span>
+                  </label>
+                  <input type="date" id="alternativeDate" class="form-control-luxury">
+                </div>
               </div>
-            </div>
-            
-            <div class="row mt-3">
               <div class="col-md-4">
-                <div class="form-group-editorial">
-                  <div class="form-select-wrapper">
-                    <select id="preferredTime" class="form-select-editorial">
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="preferredTime" class="form-field-label">
+                    <span>Time Window</span>
+                  </label>
+                  <div class="select-wrapper-luxury">
+                    <select id="preferredTime" class="form-control-luxury">
                       <option value="morning">Morning (Golden hour details)</option>
                       <option value="afternoon">Afternoon (Diffused ambient)</option>
                       <option value="twilight">Twilight facade studies</option>
                       <option value="full-day" selected>Full Day timeline</option>
                     </select>
                   </div>
-                  <label for="preferredTime" class="form-label-editorial" style="top:-12px; font-size:0.75rem; color:var(--accent-color);">PREFERRED TIME WINDOW</label>
                 </div>
               </div>
               <div class="col-md-4">
-                <div class="form-group-editorial">
-                  <input type="number" id="shootDuration" class="form-input-editorial" placeholder=" " min="1" max="10">
-                  <label for="shootDuration" class="form-label-editorial">EST. DURATION (DAYS / SHIFTS)</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="shootDuration" class="form-field-label">
+                    <span>Estimated Duration</span>
+                  </label>
+                  <input type="number" id="shootDuration" class="form-control-luxury" placeholder="e.g. 1" min="1" max="10">
                 </div>
               </div>
               <div class="col-md-4">
-                <div class="form-group-editorial">
-                  <input type="text" id="spacesCount" class="form-input-editorial" placeholder=" " required>
-                  <label for="spacesCount" class="form-label-editorial">NO. OF SPACES / SHOT COUNT *</label>
+                <div class="form-group-editorial form-field-wrapper">
+                  <label for="spacesCount" class="form-field-label">
+                    <span>Estimated Shots / Rooms <span class="required-star">*</span></span>
+                  </label>
+                  <input type="text" id="spacesCount" class="form-control-luxury" placeholder="e.g. 12-15 Angles" required>
                   <span class="validation-error-msg" id="err-spacesCount">Please enter estimated room/shot counts.</span>
                 </div>
               </div>
@@ -287,8 +346,8 @@
           </div>
 
           <!-- Fieldset 4: Scope / Services Checklist -->
-          <div class="mb-5">
-            <h2 class="form-fieldset-title">Services & Scope Required</h2>
+          <div class="form-fieldset-container">
+            <h2 class="form-fieldset-title">04 // Services & Scope Required</h2>
             <div class="custom-checkbox-container" id="checkboxServicesGroup">
               <label class="checkbox-item">
                 <input type="checkbox" id="serviceInterior" checked>
@@ -313,7 +372,7 @@
               <label class="checkbox-item">
                 <input type="checkbox" id="serviceDrone">
                 <span class="checkmark"></span>
-                <span>Drone drone / aerial elevations</span>
+                <span>Drone / aerial spatial coordinates</span>
               </label>
               <label class="checkbox-item">
                 <input type="checkbox" id="serviceVideo">
@@ -324,17 +383,16 @@
           </div>
 
           <!-- Fieldset 5: Additional Info -->
-          <div class="mb-5">
-            <h2 class="form-fieldset-title">Additional Information</h2>
-            <div class="form-group-editorial">
-              <textarea id="additionalNotes" class="form-input-editorial" placeholder=" " style="min-height: 120px;"></textarea>
-              <label for="additionalNotes" class="form-label-editorial">STYLING ASSISTANCE NEEDED, FLOOR PLANS LINK, SPECIAL RETOUCHING COMPOSITING DETAILS...</label>
+          <div class="form-fieldset-container">
+            <h2 class="form-fieldset-title">05 // Additional Brief & Spatial Notes</h2>
+            <div class="form-group-editorial form-field-wrapper mb-0">
+              <textarea id="additionalNotes" class="form-control-luxury" placeholder="Share any specific styling requirements, material highlights, architectural drawings link, or publication deadlines..." style="min-height: 120px;"></textarea>
             </div>
           </div>
 
           <!-- CTA Submit Button -->
-          <div class="text-center mt-5">
-            <button type="submit" class="btn-editorial btn-editorial-solid px-5">Send Shoot Enquiry</button>
+          <div class="text-center mt-4">
+            <button type="submit" class="btn-editorial btn-editorial-solid px-5" style="padding-top: 14px; padding-bottom: 14px; font-size: 0.85rem;">Submit Shoot Enquiry</button>
           </div>
 
         </form>
@@ -394,11 +452,31 @@
               aria-label="Submit newsletter subscription">SUBSCRIBE</button>
           </form>
           
-                    <div class="footer-socials">
-            <a href="#" aria-label="Instagram Profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width: 16px; height: 16px;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-            <a href="#" aria-label="LinkedIn Profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width: 16px; height: 16px;"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-            <a href="#" aria-label="Pinterest Board"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width: 16px; height: 16px;"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.23 2.63 7.85 6.37 9.35-.1-.79-.19-2 .04-2.86.2-.84 1.35-5.74 1.35-5.74s-.35-.69-.35-1.72c0-1.61.93-2.81 2.09-2.81 1 0 1.48.74 1.48 1.63 0 1-.63 2.5-1 3.89-.27 1.15.58 2.08 1.71 2.08 2.06 0 3.64-2.17 3.64-5.3 0-2.77-1.99-4.71-4.83-4.71-3.3 0-5.23 2.47-5.23 5.03 0 1 .38 2.07.86 2.65.1.11.11.21.08.32l-.37 1.47c-.06.24-.19.33-.44.22-1.65-.77-2.68-3.18-2.68-5.11 0-4.16 3.03-7.98 8.71-7.98 4.58 0 8.14 3.26 8.14 7.62 0 4.55-2.87 8.21-6.85 8.21-1.34 0-2.6-0.7-3.03-1.52l-.83 3.16c-.3 1.16-1.11 2.6-1.66 3.49C10.23 21.82 11.11 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"></path></svg></a>
-            <a href="#" aria-label="Behance Showcase"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width: 16px; height: 16px;"><path d="M3 18v-12h4.5a3 3 0 0 1 0 6a3 3 0 0 1 0 6h-4.5" /><path d="M3 12h4.5" /><path d="M14 13h7a3.5 3.5 0 0 0 -7 0v2a3.5 3.5 0 0 0 6.64 1" /><path d="M16 8h3l-1.5 3h-1.5z" /></svg></a>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest Board">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.546.535 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="X Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
           </div>
         </div>
       </div>
@@ -455,9 +533,5 @@
   </script>
 </body>
 </html>
-
-
-
-
 
 

@@ -81,7 +81,8 @@ html[data-theme="dark"] .form-input-editorial:focus,
 html[data-theme="dark"] .form-select-editorial:focus {
   border-bottom-color: var(--accent-color);
 }
-html[data-theme="dark"] .form-select-editorial option {
+html[data-theme="dark"] .form-select-editorial option,
+html[data-theme="dark"] .form-control-luxury option {
   background-color: var(--surface-color) !important;
   color: var(--text-primary) !important;
 }

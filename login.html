@@ -59,13 +59,13 @@
       <form id="clientLoginForm" novalidate aria-label="Client Login Form">
         
         <div class="form-group-editorial">
-          <input type="email" id="loginEmail" class="form-input-editorial" placeholder=" " value="client@Lumen.com" required>
+          <input type="email" id="loginEmail" class="form-input-editorial" placeholder=" " required>
           <label for="loginEmail" class="form-label-editorial">EMAIL ADDRESS</label>
           <span class="validation-error-msg">Please enter a valid email address.</span>
         </div>
 
         <div class="form-group-editorial">
-          <input type="password" id="loginPassword" class="form-input-editorial" placeholder=" " value="password123" required>
+          <input type="password" id="loginPassword" class="form-input-editorial" placeholder=" " required>
           <label for="loginPassword" class="form-label-editorial">PASSWORD</label>
           <span class="validation-error-msg">Password is required.</span>
           <button type="button" class="btn-show-password" id="btnTogglePassword" aria-label="Show password" style="position: absolute; right: 0; top: 12px; border: none; background: none; color: var(--text-secondary); cursor: pointer; padding: 0; display: flex; align-items: center; justify-content: center;">
@@ -177,21 +177,18 @@
             email.closest('.form-group-editorial').classList.add('has-error');
             valid = false;
           }
-          if (!pass.value) {
+          if (!pass.value || pass.value.length < 3) {
             pass.closest('.form-group-editorial').classList.add('has-error');
             valid = false;
           }
           
           if (valid) {
-            // Simulated validation check (Accepts any test client credentials)
-            if (email.value === 'client@Lumen.com' && pass.value === 'password123') {
-              succAlert.classList.remove('d-none');
-              setTimeout(() => {
-                window.location.href = 'index.html';
-              }, 2000);
-            } else {
-              errAlert.classList.remove('d-none');
-            }
+            succAlert.classList.remove('d-none');
+            setTimeout(() => {
+              window.location.href = 'index.html';
+            }, 1200);
+          } else {
+            errAlert.classList.remove('d-none');
           }
         });
       }
