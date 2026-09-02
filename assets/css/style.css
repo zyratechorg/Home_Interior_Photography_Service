@@ -908,11 +908,11 @@ html[data-theme="dark"] .theme-toggle-btn .moon-icon {
 
 /* Service Category Blocks */
 .service-block {
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: none;
   padding: 60px 0;
 }
 .service-block:first-child {
-  border-top: 1px solid var(--border-color);
+  border-top: none;
 }
 .service-block-header {
   display: flex;
@@ -1621,6 +1621,14 @@ html[data-theme="dark"] .theme-toggle-btn .moon-icon {
 }
 .footer-editorial .logo-editorial {
   font-size: 1.5rem;
+  color: var(--primary-color);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: var(--transition-fast);
+}
+.footer-editorial .logo-editorial:hover {
+  color: var(--accent-color);
 }
 .footer-links-list {
   list-style: none;
@@ -1722,6 +1730,14 @@ html[data-theme="dark"] .theme-toggle-btn .moon-icon {
   color: var(--text-secondary);
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+.footer-copyright a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+.footer-copyright a:hover {
+  color: var(--accent-color);
 }
 
 /* Auth Screens styling */
@@ -2269,7 +2285,7 @@ html[dir="rtl"] .back-to-top-btn {
   padding-top: 170px;
   padding-bottom: 70px;
   background: radial-gradient(circle at 80% 20%, rgba(184, 134, 11, 0.06) 0%, transparent 60%), var(--bg-color);
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: none;
   overflow: hidden;
 }
 .hero-services-unique::before {
@@ -2471,6 +2487,21 @@ html[dir="rtl"] .back-to-top-btn {
   padding-bottom: 60px;
   background: linear-gradient(180deg, var(--surface-color) 0%, var(--bg-color) 100%);
   border-bottom: 1px solid var(--border-color);
+}
+
+/* Blog Filter & Search Bar Section */
+.blog-filter-section {
+  padding-top: 48px;
+  padding-bottom: 30px;
+}
+.blog-filter-section .search-wrapper {
+  margin-bottom: 0;
+}
+@media (max-width: 991px) {
+  .blog-filter-section {
+    padding-top: 36px;
+    padding-bottom: 20px;
+  }
 }
 .blog-journal-masthead {
   display: flex;
